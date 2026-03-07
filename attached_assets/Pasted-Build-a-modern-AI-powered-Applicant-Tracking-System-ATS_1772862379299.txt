@@ -1,0 +1,151 @@
+Build a modern AI-powered Applicant Tracking System (ATS) for HR teams that automatically shortlists resumes based on keywords.
+
+Technology Stack:
+Frontend: React + Tailwind CSS
+Backend: Node.js + Express
+Database: MongoDB
+File Processing: Python or Node libraries for PDF/DOCX parsing
+
+Main Modules and Features:
+
+1. HR Login / Authentication
+Create a secure login page for HR users.
+Features:
+- Email and password login
+- Optional signup for new HR users
+- Session-based authentication
+- Dashboard after login
+
+2. Resume Upload Module
+HR should be able to upload multiple resumes at once.
+
+Requirements:
+- Drag and drop upload area
+- Support PDF and DOCX files
+- Store resumes in server folder
+- Automatically extract text from resumes
+
+3. Job Position Form
+Create a form where HR defines job details.
+
+Form Fields:
+- Job Title
+- Department
+- Experience required
+- Skills required
+- Job description
+- Upload keyword file option (TXT/CSV)
+
+4. Keyword File System
+Allow HR to upload a keyword file that contains important skills.
+
+Example keyword file:
+python
+machine learning
+data analysis
+sql
+deep learning
+nlp
+
+The system should read the file and use these keywords for resume matching.
+
+5. Resume Keyword Matching Engine
+After resumes are uploaded:
+- Extract text from each resume
+- Compare with keyword list
+- Count keyword matches
+- Generate a score for each resume
+
+Example scoring logic:
+Score = (Matched Keywords / Total Keywords) * 100
+
+Display results like:
+Resume Name | Matched Keywords | Score | Rank
+
+6. Resume Viewer
+Add a resume preview system.
+
+Features:
+- Click resume → open viewer
+- Display PDF directly in browser
+- Highlight matched keywords in the resume
+
+7. Resume Grouping Feature
+Allow HR to group shortlisted candidates.
+
+Groups:
+- Highly Qualified
+- Medium Match
+- Low Match
+- Rejected
+
+Drag-and-drop resumes between groups.
+
+8. Export and Save Feature
+Allow HR to save grouped resumes into folders on desktop.
+
+Example:
+Desktop/
+ATS_Shortlisted/
+    Highly_Qualified/
+    Medium_Match/
+    Low_Match/
+
+Export formats:
+- Copy resume files
+- Generate Excel summary report
+- Generate interview shortlist list
+
+9. Search and Filter
+Add search functionality.
+
+Filters:
+- Keyword match score
+- Experience
+- Skills
+- Resume name
+
+10. Analytics Dashboard
+Create a dashboard showing:
+
+- Total resumes uploaded
+- Number shortlisted
+- Top matching candidates
+- Keyword frequency analysis
+- Skill distribution chart
+
+11. Attractive and Modern UI
+Do NOT build a common UI.
+
+Design Requirements:
+- Modern glassmorphism or neumorphism design
+- Animated cards and smooth transitions
+- Interactive dashboard widgets
+- Elegant drag-and-drop UI for resume grouping
+- Dark mode + light mode toggle
+- Professional HR-friendly design
+
+12. Additional Smart Features (Important)
+Add these intelligent improvements:
+
+- AI skill extraction from resumes
+- Synonym keyword matching (AI ≈ Artificial Intelligence)
+- Resume duplicate detection
+- Candidate ranking algorithm
+- Interview shortlist export
+- Notification when a strong candidate appears
+
+13. Folder Automation
+Add feature:
+HR clicks "Save Shortlisted Candidates" → system automatically creates folders and copies resumes to local directory.
+
+14. Tech Quality Requirements
+- Clean modular code
+- REST API architecture
+- Error handling
+- File validation
+- Responsive UI
+- Easy deployment
+
+Goal:
+Build a smart ATS system that helps HR quickly scan hundreds of resumes and automatically shortlist the best candidates using keyword matching and scoring.
